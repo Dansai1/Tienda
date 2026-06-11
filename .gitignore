@@ -1,0 +1,17 @@
+# IntelliJ
+.idea/
+
+# Maven
+backend/target/
+
+# Logs
+*.log
+
+# Linux
+.directory
+
+# VSCode
+.vscode/
+
+# Archivos temporales
+*.swp
