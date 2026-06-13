@@ -1,5 +1,6 @@
 package com.tienda.backend.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.tienda.backend.enums.EstadoOrden;
 import jakarta.persistence.*;
 
@@ -23,5 +24,6 @@ public class Orden {
     private Usuario usuario;
 
     @OneToMany(mappedBy = "orden")
+    @JsonIgnore
     private List<DetalleOrden> detalleOrdenes;
 }
