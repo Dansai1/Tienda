@@ -8,11 +8,11 @@
 - [x] Probar CRUD completo en Postman
 
 ### Marca
-- [] Implementar MarcaService
-- [] Implementar MarcaCntroller
-- [] Probar CRUD completo en Postman
+- [x] Implementar MarcaService
+- [x] Implementar MarcaCntroller
+- [x] Probar CRUD completo en Postman
 
 ### Usuario
-- [] Implementar UsuarioService
-- [] Implementar UsuarioController
-- [] Probar CRUD completo en Postman
+- [x] Implementar UsuarioService
+- [x] Implementar UsuarioController
+- [x] Probar CRUD completo en Postman
