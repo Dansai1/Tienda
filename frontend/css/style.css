@@ -1,0 +1,73 @@
+/* ============================
+   ESTILOS GENERALES
+============================ */
+
+body{
+
+}
+
+button{
+  padding: .8rem;
+}
+
+/* ============================
+   CATÁLOGO
+============================ */
+
+#catalogo{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tarjeta{
+  border: 1px solid #ccc;
+  padding: 1rem;
+}
+
+.imagen-producto{
+  width: 200px;
+}
+
+.nombre-producto{
+}
+
+.precio-producto{
+
+}
+
+.boton-producto{
+
+}
+
+/* ============================
+   DETALLE DEL PRODUCTO
+============================ */
+
+#producto{
+  display: flex;
+  gab: 2rem;
+  padding: 2rem;
+}
+
+.tarjetaDatos{
+  display: flex;
+  flex-direction: column;
+  gab: 1rem;
+}
+
+.descripcion-producto{
+
+}
+
+.stock-producto{
+
+}
+
+.boton-comprar{
+
+}
+
+.boton-agregar{
+
+}

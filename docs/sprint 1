@@ -1,0 +1,70 @@
+🚀 Sprint 1 - Mostrar catálogo de productos
+Objetivo general
+
+El usuario podrá entrar a la tienda desde el navegador y visualizar el catálogo de productos almacenados en MariaDB mediante la API REST.
+
+📌 Backend
+
+Como el CRUD de Productos ya está terminado, únicamente haremos pequeños ajustes para dejar la API lista para el frontend.
+
+Producto
+Crear endpoint para listar únicamente productos activos.
+Verificar que el JSON enviado al frontend no contenga información innecesaria.
+Realizar pruebas finales en Postman.
+
+💻 Frontend
+1. Crear la estructura del proyecto   --- LISTO
+frontend/
+│── index.html
+│── producto.html
+├── css/
+│     style.css
+├── js/
+│     api.js
+│     productos.js
+│     producto.js
+│     utils.js
+└── img/
+
+Objetivo:
+Crear la estructura inicial.
+
+----------------------------------------------------
+2. Implementar la comunicación con la API  --- LISTO
+GET /api/productos/activos
+
+Objetivos:
+Configurar fetch().
+Recibir correctamente el JSON.
+Mostrar errores si la API no responde.
+
+---------------------------------------------------
+3. Vista del catálogo     --- LISTO
+Tomando como referencia el mockup.
+No buscamos que sea bonito.
+Buscamos que funcione.
+Cada tarjeta deberá mostrar:
+Imagen
+Nombre
+Precio
+Botón "Ver detalle"
+
+------------------------------------------------
+4. Vista de detalle
+También basada en el mockup.
+Debe mostrar:
+Nombre
+Descripción
+Precio
+Stock
+Botón "Agregar al carrito"
+El botón todavía no implementará el carrito.
+
+
+----------------------------------------------
+5. Estilos mínimos
+No dedicar tiempo al diseño.
+Únicamente:
+Distribución correcta.
+Tamaños consistentes.
+Navegación funcional.

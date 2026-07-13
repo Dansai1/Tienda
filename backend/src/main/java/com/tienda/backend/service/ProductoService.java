@@ -22,8 +22,11 @@ public class ProductoService {
         this.marcaRepository = marcaRepository;
     }
 
-    public List<Producto> listarTodos() {
+    public List<Producto> listarActivos() {
         return productoRepository.findByActivoTrue();
+    }
+    public List<Producto> listarTodos() {
+        return productoRepository.findAll();
     }
 
     public Producto buscarPorId(Long id){
@@ -68,6 +71,13 @@ public class ProductoService {
         producto.setCategoria(categoria);
         producto.setMarca(marca);
 
+        return productoRepository.save(producto);
+    }
+
+    public Producto activar(Long id){
+        Producto producto = buscarPorId(id);
+
+        producto.setActivo(true);
         return productoRepository.save(producto);
     }
 

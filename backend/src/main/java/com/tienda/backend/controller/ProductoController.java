@@ -18,7 +18,7 @@ public class ProductoController {
 
     @GetMapping
     public List<Producto> listarTodos(){
-        return productoService.listarTodos();
+        return productoService.listarActivos();
     }
 
     @GetMapping("/{id}")
@@ -34,6 +34,11 @@ public class ProductoController {
     @PutMapping("/{id}")
     public Producto actualizar(@PathVariable Long id, @RequestBody Producto producto){
         return productoService.actualizar(id, producto);
+    }
+
+    @PutMapping("/{id}/activar")
+    public Producto activar(@PathVariable Long id){
+        return productoService.activar(id);
     }
 
     @DeleteMapping("/{id}")
